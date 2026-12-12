@@ -1,0 +1,1197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 400" fill="white" stroke="#164899" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="h" width="3.5" height="4" patternUnits="userSpaceOnUse"><path d="M0 4 3.5 0" stroke-width=".6"/></pattern>
+<g id="w"><path d="M0 21V5Q1 2 5 0Q9 2 10 5V21Z" fill="url(#h)"/><path d="M5 5V21M0 10H10M-2 22H12M2 20V6Q3 4 5 3Q8 4 8 6V20"/></g>
+<g id="fin"><path d="M-4 1V-8L-2 -12L0 -32L2 -12L4 -8V1ZM-5 -7H5M-3 -13H3M0 -8V0M0 -36V-30"/></g>
+<g id="chim"><path d="M0 0V-22H3V-26H6V-22H9V-26H12V-22H14V0ZM-1 -21H15M-1 -18H15M10 -17V-3"/></g>
+<g id="spire"><path d="M0 -15V6M-4 -11H4M-22 151L0 0L22 151Z"/><path d="M0 0L22 151H6Z" fill="url(#h)"/><path d="M0 0L-7 151M-16 113H16M-13 95H13M-8 61H8M-5 38H5M-6 145L0 117L6 145ZM0 127V146"/>
+<path d="M-32 320V161L-23 142H23L32 161V320Z"/>
+<path d="M-34 230H34M-34 233H34M-34 245H34M-34 248H34M-31 154H31M-31 158H31M-31 165H31M-28 171H28M-32 222H32M-20 172V224M20 172V224"/>
+<path d="M-28 149H28V157H-28ZM-17 149L-12 122L-6 149ZM6 149L12 122L17 149Z"/>
+
+<use href="#fin" transform="translate(-30 153) scale(1.35)"/>
+<rect x="-32" y="160" width="4" height="67" fill="white"/>
+<use href="#fin" transform="translate(-30 237) scale(0.85)"/>
+<rect x="-32" y="246" width="4" height="70" fill="white"/>
+<use href="#fin" transform="translate(-19 153) scale(1)"/>
+<rect x="-21" y="160" width="4" height="67" fill="white"/>
+<use href="#fin" transform="translate(-19 237) scale(0.85)"/>
+<rect x="-21" y="246" width="4" height="70" fill="white"/>
+<use href="#fin" transform="translate(19 153) scale(1)"/>
+<rect x="17" y="160" width="4" height="67" fill="white"/>
+<use href="#fin" transform="translate(19 237) scale(0.85)"/>
+<rect x="17" y="246" width="4" height="70" fill="white"/>
+<use href="#fin" transform="translate(30 153) scale(1.35)"/>
+<rect x="28" y="160" width="4" height="67" fill="white"/>
+<use href="#fin" transform="translate(30 237) scale(0.85)"/>
+<rect x="28" y="246" width="4" height="70" fill="white"/>
+<use href="#w" transform="translate(-15 177) scale(1.45)"/>
+<use href="#w" transform="translate(-14 259) scale(1.2)"/>
+<use href="#w" transform="translate(1 177) scale(1.45)"/>
+<use href="#w" transform="translate(2 259) scale(1.2)"/>
+<rect x="-15" y="236" width="2" height="5" fill="white"/>
+<rect x="-10" y="236" width="2" height="5" fill="white"/>
+<rect x="-5" y="236" width="2" height="5" fill="white"/>
+<rect x="0" y="236" width="2" height="5" fill="white"/>
+<rect x="5" y="236" width="2" height="5" fill="white"/>
+<rect x="10" y="236" width="2" height="5" fill="white"/>
+<rect x="15" y="236" width="2" height="5" fill="white"/>
+<circle cx="0" cy="293" r="13"/><circle cx="0" cy="293" r="10"/><path d="M0 286V293L6 296"/></g>
+<g id="dome">
+<path d="M0 0V25M-5 7H5M-3 3L9 5L-3 7Z"/>
+<circle cy="17" r="3"/>
+<path d="M-13 60V37Q-12 29 0 23Q12 29 13 37V60ZM-14 38H14M-15 41H15M-16 58H16M-18 62H18M-13 33H13M-9 55V44H-6V55ZM-2 55V44H2V55ZM6 55V44H9V55Z"/>
+<path d="M-91 164Q-88 82 -18 65H18Q88 82 91 164Z"/>
+
+<path d="M-16.7 67 Q-85.3 85 -85.3 163" fill="none" stroke-width="0.85"/>
+<path d="M-15.2 67 Q-83.8 85 -83.8 163" fill="none" stroke-width="0.85"/>
+<path d="M-15.3 67 Q-78.3 85 -78.3 163" fill="none" stroke-width="0.85"/>
+<path d="M-13.8 67 Q-76.8 85 -76.8 163" fill="none" stroke-width="0.85"/>
+<path d="M-12.4 67 Q-63.5 85 -63.5 163" fill="none" stroke-width="0.85"/>
+<path d="M-10.9 67 Q-62.0 85 -62.0 163" fill="none" stroke-width="0.85"/>
+<path d="M-8.7 67 Q-44.4 85 -44.4 163" fill="none" stroke-width="0.85"/>
+<path d="M-7.199999999999999 67 Q-42.9 85 -42.9 163" fill="none" stroke-width="0.85"/>
+<path d="M-4.4 67 Q-22.6 85 -22.6 163" fill="none" stroke-width="0.85"/>
+<path d="M-2.9000000000000004 67 Q-21.1 85 -21.1 163" fill="none" stroke-width="0.85"/>
+<path d="M0 67 Q0 85 0 163" fill="none" stroke-width="0.85"/>
+<path d="M1.5 67 Q1.5 85 1.5 163" fill="none" stroke-width="0.85"/>
+<path d="M4.4 67 Q22.6 85 22.6 163" fill="none" stroke-width="0.85"/>
+<path d="M5.9 67 Q24.1 85 24.1 163" fill="none" stroke-width="0.85"/>
+<path d="M8.7 67 Q44.4 85 44.4 163" fill="none" stroke-width="0.85"/>
+<path d="M10.2 67 Q45.9 85 45.9 163" fill="none" stroke-width="0.85"/>
+<path d="M12.4 67 Q63.5 85 63.5 163" fill="none" stroke-width="0.85"/>
+<path d="M13.9 67 Q65.0 85 65.0 163" fill="none" stroke-width="0.85"/>
+<path d="M15.3 67 Q78.3 85 78.3 163" fill="none" stroke-width="0.85"/>
+<path d="M16.8 67 Q79.8 85 79.8 163" fill="none" stroke-width="0.85"/>
+<path d="M16.7 67 Q85.3 85 85.3 163" fill="none" stroke-width="0.85"/>
+<path d="M18.2 67 Q86.8 85 86.8 163" fill="none" stroke-width="0.85"/>
+<path d="M0 72H37" fill="none" stroke-width="0.5"/>
+<path d="M0 84H56" fill="none" stroke-width="0.5"/>
+<path d="M0 111H78" fill="none" stroke-width="0.5"/>
+<path d="M0 137H88" fill="none" stroke-width="0.5"/>
+<path d="M0 154H91" fill="none" stroke-width="0.5"/>
+<rect x="-92" y="164" width="184" height="20" fill="url(#h)"/>
+<rect x="-86" y="168" width="3" height="10" fill="white"/>
+<rect x="-80" y="168" width="3" height="10" fill="white"/>
+<rect x="-74" y="168" width="3" height="10" fill="white"/>
+<rect x="-68" y="168" width="3" height="10" fill="white"/>
+<rect x="-62" y="168" width="3" height="10" fill="white"/>
+<rect x="-56" y="168" width="3" height="10" fill="white"/>
+<rect x="-50" y="168" width="3" height="10" fill="white"/>
+<rect x="-44" y="168" width="3" height="10" fill="white"/>
+<rect x="-38" y="168" width="3" height="10" fill="white"/>
+<rect x="-32" y="168" width="3" height="10" fill="white"/>
+<rect x="-26" y="168" width="3" height="10" fill="white"/>
+<rect x="-20" y="168" width="3" height="10" fill="white"/>
+<rect x="-14" y="168" width="3" height="10" fill="white"/>
+<rect x="-8" y="168" width="3" height="10" fill="white"/>
+<rect x="-2" y="168" width="3" height="10" fill="white"/>
+<rect x="4" y="168" width="3" height="10" fill="white"/>
+<rect x="10" y="168" width="3" height="10" fill="white"/>
+<rect x="16" y="168" width="3" height="10" fill="white"/>
+<rect x="22" y="168" width="3" height="10" fill="white"/>
+<rect x="28" y="168" width="3" height="10" fill="white"/>
+<rect x="34" y="168" width="3" height="10" fill="white"/>
+<rect x="40" y="168" width="3" height="10" fill="white"/>
+<rect x="46" y="168" width="3" height="10" fill="white"/>
+<rect x="52" y="168" width="3" height="10" fill="white"/>
+<rect x="58" y="168" width="3" height="10" fill="white"/>
+<rect x="64" y="168" width="3" height="10" fill="white"/>
+<rect x="70" y="168" width="3" height="10" fill="white"/>
+<rect x="76" y="168" width="3" height="10" fill="white"/>
+<rect x="82" y="168" width="3" height="10" fill="white"/>
+<rect x="-100" y="185" width="200" height="155" fill="white"/>
+<rect x="-92" y="161" width="184" height="3" fill="white"/>
+<rect x="-94" y="165" width="188" height="3" fill="white"/>
+<rect x="-102" y="181" width="204" height="3" fill="white"/>
+<rect x="-104" y="187" width="208" height="3" fill="white"/>
+<rect x="-97" y="194" width="194" height="3" fill="white"/>
+<rect x="-109" y="274" width="218" height="3" fill="white"/>
+<rect x="-112" y="280" width="224" height="3" fill="white"/>
+<rect x="-109" y="289" width="218" height="3" fill="white"/>
+<rect x="-105" y="300" width="210" height="3" fill="white"/>
+<g transform="translate(-95 200) scale(0.57)">
+<path d="M-2 0H11V4H-2ZM0 6H9L10 69H-1ZM-2 70H11V73H-2ZM3 9V67M6 9V67" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(-80 200) scale(1)">
+<path d="M-2 0H11V4H-2ZM0 6H9L10 69H-1ZM-2 70H11V73H-2ZM3 9V67M6 9V67" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(-48 200) scale(1)">
+<path d="M-2 0H11V4H-2ZM0 6H9L10 69H-1ZM-2 70H11V73H-2ZM3 9V67M6 9V67" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(-8 200) scale(1)">
+<path d="M-2 0H11V4H-2ZM0 6H9L10 69H-1ZM-2 70H11V73H-2ZM3 9V67M6 9V67" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(34 200) scale(1)">
+<path d="M-2 0H11V4H-2ZM0 6H9L10 69H-1ZM-2 70H11V73H-2ZM3 9V67M6 9V67" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(69 200) scale(1)">
+<path d="M-2 0H11V4H-2ZM0 6H9L10 69H-1ZM-2 70H11V73H-2ZM3 9V67M6 9V67" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(89 200) scale(0.57)">
+<path d="M-2 0H11V4H-2ZM0 6H9L10 69H-1ZM-2 70H11V73H-2ZM3 9V67M6 9V67" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(-65 211) scale(1)">
+<path d="M-7 9L5 0L17 9ZM-6 11H16M-4 13V44H14V13ZM-5 46H15" fill="none" stroke-width="1"/>
+<use href="#w" transform="translate(-1 16) scale(1.2)"/>
+<circle cx="5" cy="-4" r="4"/>
+</g>
+<g transform="translate(-29 211) scale(1)">
+<path d="M-7 9L5 0L17 9ZM-6 11H16M-4 13V44H14V13ZM-5 46H15" fill="none" stroke-width="1"/>
+<use href="#w" transform="translate(-1 16) scale(1.2)"/>
+<circle cx="5" cy="-4" r="4"/>
+</g>
+<g transform="translate(14 211) scale(1)">
+<path d="M-7 9L5 0L17 9ZM-6 11H16M-4 13V44H14V13ZM-5 46H15" fill="none" stroke-width="1"/>
+<use href="#w" transform="translate(-1 16) scale(1.2)"/>
+<circle cx="5" cy="-4" r="4"/>
+</g>
+<g transform="translate(51 211) scale(1)">
+<path d="M-7 9L5 0L17 9ZM-6 11H16M-4 13V44H14V13ZM-5 46H15" fill="none" stroke-width="1"/>
+<use href="#w" transform="translate(-1 16) scale(1.2)"/>
+<circle cx="5" cy="-4" r="4"/>
+</g>
+<use href="#w" transform="translate(-90 309) scale(1.4)"/>
+<use href="#w" transform="translate(-60 309) scale(1.4)"/>
+<use href="#w" transform="translate(-30 309) scale(1.4)"/>
+<use href="#w" transform="translate(0 309) scale(1.4)"/>
+<use href="#w" transform="translate(30 309) scale(1.4)"/>
+<use href="#w" transform="translate(60 309) scale(1.4)"/>
+<use href="#w" transform="translate(90 309) scale(1.4)"/>
+</g></defs>
+<g opacity=".58">
+<g transform="translate(0 296) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 26 L11 0H93L104 26Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="26" width="104" height="170" fill="white"/>
+<rect x="-2" y="26" width="108" height="3" fill="white"/>
+<path d="M6 26v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 13) scale(0.6)"/>
+<path d="M43 26v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 13) scale(0.6)"/>
+<path d="M80 26v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 13) scale(0.6)"/>
+<g transform="translate(7 37) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 63H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 73) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 99H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 109) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 135H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(100 277) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 21 L11 0H93L104 21Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="21" width="104" height="170" fill="white"/>
+<rect x="-2" y="21" width="108" height="3" fill="white"/>
+<path d="M6 21v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 8) scale(0.6)"/>
+<path d="M43 21v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 8) scale(0.6)"/>
+<path d="M80 21v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 8) scale(0.6)"/>
+<g transform="translate(7 32) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 58H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 68) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 94H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 104) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 130H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(200 297) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 34 L11 0H93L104 34Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="34" width="104" height="170" fill="white"/>
+<rect x="-2" y="34" width="108" height="3" fill="white"/>
+<path d="M6 34v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 21) scale(0.6)"/>
+<path d="M43 34v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 21) scale(0.6)"/>
+<path d="M80 34v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 21) scale(0.6)"/>
+<g transform="translate(7 45) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 71H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 81) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 107H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 117) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 143H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(300 284) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 33 L11 0H93L104 33Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="33" width="104" height="170" fill="white"/>
+<rect x="-2" y="33" width="108" height="3" fill="white"/>
+<path d="M6 33v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 20) scale(0.6)"/>
+<path d="M43 33v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 20) scale(0.6)"/>
+<path d="M80 33v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 20) scale(0.6)"/>
+<g transform="translate(7 44) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 70H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 80) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 106H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 116) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 142H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(400 283) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 28 L11 0H93L104 28Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="28" width="104" height="170" fill="white"/>
+<rect x="-2" y="28" width="108" height="3" fill="white"/>
+<path d="M6 28v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 15) scale(0.6)"/>
+<path d="M43 28v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 15) scale(0.6)"/>
+<path d="M80 28v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 15) scale(0.6)"/>
+<g transform="translate(7 39) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 65H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 75) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 101H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 111) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 137H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(500 249) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 23 L11 0H93L104 23Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="23" width="104" height="170" fill="white"/>
+<rect x="-2" y="23" width="108" height="3" fill="white"/>
+<path d="M6 23v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 10) scale(0.6)"/>
+<path d="M43 23v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 10) scale(0.6)"/>
+<path d="M80 23v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 10) scale(0.6)"/>
+<g transform="translate(7 34) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 60H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 70) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 96H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 106) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 132H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(600 250) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 30 L11 0H93L104 30Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="30" width="104" height="170" fill="white"/>
+<rect x="-2" y="30" width="108" height="3" fill="white"/>
+<path d="M6 30v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 17) scale(0.6)"/>
+<path d="M43 30v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 17) scale(0.6)"/>
+<path d="M80 30v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 17) scale(0.6)"/>
+<g transform="translate(7 41) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 67H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 77) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 103H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 113) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 139H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(700 267) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 20 L11 0H93L104 20Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="20" width="104" height="170" fill="white"/>
+<rect x="-2" y="20" width="108" height="3" fill="white"/>
+<path d="M6 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 7) scale(0.6)"/>
+<path d="M43 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 7) scale(0.6)"/>
+<path d="M80 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 7) scale(0.6)"/>
+<g transform="translate(7 31) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 57H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 67) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 93H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 103) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 129H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(800 288) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 21 L11 0H93L104 21Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="21" width="104" height="170" fill="white"/>
+<rect x="-2" y="21" width="108" height="3" fill="white"/>
+<path d="M6 21v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 8) scale(0.6)"/>
+<path d="M43 21v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 8) scale(0.6)"/>
+<path d="M80 21v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 8) scale(0.6)"/>
+<g transform="translate(7 32) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 58H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 68) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 94H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 104) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 130H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(900 280) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 36 L11 0H93L104 36Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="36" width="104" height="170" fill="white"/>
+<rect x="-2" y="36" width="108" height="3" fill="white"/>
+<path d="M6 36v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 23) scale(0.6)"/>
+<path d="M43 36v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 23) scale(0.6)"/>
+<path d="M80 36v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 23) scale(0.6)"/>
+<g transform="translate(7 47) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 73H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 83) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 109H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 119) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 145H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(1000 255) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 19 L11 0H93L104 19Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="19" width="104" height="170" fill="white"/>
+<rect x="-2" y="19" width="108" height="3" fill="white"/>
+<path d="M6 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 6) scale(0.6)"/>
+<path d="M43 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 6) scale(0.6)"/>
+<path d="M80 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 6) scale(0.6)"/>
+<g transform="translate(7 30) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 56H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 66) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 92H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 102) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 128H104" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(1100 252) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 29 L11 0H93L104 29Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="29" width="104" height="170" fill="white"/>
+<rect x="-2" y="29" width="108" height="3" fill="white"/>
+<path d="M6 29v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 16) scale(0.6)"/>
+<path d="M43 29v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 16) scale(0.6)"/>
+<path d="M80 29v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 16) scale(0.6)"/>
+<g transform="translate(7 40) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 66H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 76) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 102H104" fill="none" stroke-width="1"/>
+<g transform="translate(7 112) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 138H104" fill="none" stroke-width="1"/>
+</g>
+<use href="#spire" transform="translate(385 103) scale(0.73)"/>
+<use href="#spire" transform="translate(1029 152) scale(0.62)"/>
+</g>
+<use href="#spire" transform="translate(246 30) scale(1.18)"/>
+<use href="#dome" transform="translate(750 74) scale(1.12)"/>
+<g transform="translate(0 349) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<use href="#chim" transform="translate(101 7) scale(0.8)"/>
+<path d="M0 25 L11 0H107L118 25Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="25" width="118" height="170" fill="white"/>
+<rect x="-2" y="25" width="122" height="3" fill="white"/>
+<path d="M6 25v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 12) scale(0.6)"/>
+<path d="M43 25v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 12) scale(0.6)"/>
+<path d="M80 25v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 12) scale(0.6)"/>
+<g transform="translate(7 36) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 62H118" fill="none" stroke-width="1"/>
+<g transform="translate(7 72) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 98H118" fill="none" stroke-width="1"/>
+<g transform="translate(7 108) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 134H118" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(112 319) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 22 L11 0H75L86 22Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="22" width="86" height="170" fill="white"/>
+<rect x="-2" y="22" width="90" height="3" fill="white"/>
+<path d="M6 22v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 9) scale(0.6)"/>
+<path d="M43 22v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 9) scale(0.6)"/>
+<g transform="translate(7 33) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+</g>
+<path d="M0 59H86" fill="none" stroke-width="1"/>
+<g transform="translate(7 69) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+</g>
+<path d="M0 95H86" fill="none" stroke-width="1"/>
+<g transform="translate(7 105) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+</g>
+<path d="M0 131H86" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(192 364) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 18 L11 0H97L108 18Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="18" width="108" height="170" fill="white"/>
+<rect x="-2" y="18" width="112" height="3" fill="white"/>
+<path d="M6 18v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 5) scale(0.6)"/>
+<path d="M43 18v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 5) scale(0.6)"/>
+<path d="M80 18v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 5) scale(0.6)"/>
+<g transform="translate(7 29) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 55H108" fill="none" stroke-width="1"/>
+<g transform="translate(7 65) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 91H108" fill="none" stroke-width="1"/>
+<g transform="translate(7 101) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 127H108" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(284 298) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<use href="#chim" transform="translate(101 7) scale(0.8)"/>
+<path d="M0 27 L11 0H105L116 27Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="27" width="116" height="170" fill="white"/>
+<rect x="-2" y="27" width="120" height="3" fill="white"/>
+<path d="M6 27v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 14) scale(0.6)"/>
+<path d="M43 27v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 14) scale(0.6)"/>
+<path d="M80 27v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 14) scale(0.6)"/>
+<g transform="translate(7 38) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 64H116" fill="none" stroke-width="1"/>
+<g transform="translate(7 74) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 100H116" fill="none" stroke-width="1"/>
+<g transform="translate(7 110) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 136H116" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(392 285) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 31 L11 0H89L100 31Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="31" width="100" height="170" fill="white"/>
+<rect x="-2" y="31" width="104" height="3" fill="white"/>
+<path d="M6 31v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 18) scale(0.6)"/>
+<path d="M43 31v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 18) scale(0.6)"/>
+<path d="M80 31v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 18) scale(0.6)"/>
+<g transform="translate(7 42) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 68H100" fill="none" stroke-width="1"/>
+<g transform="translate(7 78) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 104H100" fill="none" stroke-width="1"/>
+<g transform="translate(7 114) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 140H100" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(490 308) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<use href="#chim" transform="translate(101 7) scale(0.8)"/>
+<path d="M0 20 L11 0H136L147 20Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="20" width="147" height="170" fill="white"/>
+<rect x="-2" y="20" width="151" height="3" fill="white"/>
+<path d="M6 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 7) scale(0.6)"/>
+<path d="M43 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 7) scale(0.6)"/>
+<path d="M80 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 7) scale(0.6)"/>
+<path d="M117 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(121 7) scale(0.6)"/>
+<g transform="translate(7 31) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+<use href="#w" transform="translate(102 0) scale(1)"/>
+</g>
+<path d="M0 57H147" fill="none" stroke-width="1"/>
+<g transform="translate(7 67) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+<use href="#w" transform="translate(102 0) scale(1)"/>
+</g>
+<path d="M0 93H147" fill="none" stroke-width="1"/>
+<g transform="translate(7 103) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+<use href="#w" transform="translate(102 0) scale(1)"/>
+</g>
+<path d="M0 129H147" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(610 328) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 33 L11 0H90L101 33Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="33" width="101" height="170" fill="white"/>
+<rect x="-2" y="33" width="105" height="3" fill="white"/>
+<path d="M6 33v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 20) scale(0.6)"/>
+<path d="M43 33v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 20) scale(0.6)"/>
+<path d="M80 33v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 20) scale(0.6)"/>
+<g transform="translate(7 44) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 70H101" fill="none" stroke-width="1"/>
+<g transform="translate(7 80) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 106H101" fill="none" stroke-width="1"/>
+<g transform="translate(7 116) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+</g>
+<path d="M0 142H101" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(713 355) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<use href="#chim" transform="translate(101 7) scale(0.8)"/>
+<path d="M0 16 L11 0H113L124 16Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="16" width="124" height="170" fill="white"/>
+<rect x="-2" y="16" width="128" height="3" fill="white"/>
+<path d="M6 16v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 3) scale(0.6)"/>
+<path d="M43 16v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 3) scale(0.6)"/>
+<path d="M80 16v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 3) scale(0.6)"/>
+<g transform="translate(7 27) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 53H124" fill="none" stroke-width="1"/>
+<g transform="translate(7 63) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 89H124" fill="none" stroke-width="1"/>
+<g transform="translate(7 99) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 125H124" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(827 308) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<path d="M0 19 L11 0H77L88 19Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="19" width="88" height="170" fill="white"/>
+<rect x="-2" y="19" width="92" height="3" fill="white"/>
+<path d="M6 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 6) scale(0.6)"/>
+<path d="M43 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 6) scale(0.6)"/>
+<g transform="translate(7 30) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+</g>
+<path d="M0 56H88" fill="none" stroke-width="1"/>
+<g transform="translate(7 66) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+</g>
+<path d="M0 92H88" fill="none" stroke-width="1"/>
+<g transform="translate(7 102) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+</g>
+<path d="M0 128H88" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(904 277) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<use href="#chim" transform="translate(101 7) scale(0.8)"/>
+<path d="M0 19 L11 0H102L113 19Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="19" width="113" height="170" fill="white"/>
+<rect x="-2" y="19" width="117" height="3" fill="white"/>
+<path d="M6 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 6) scale(0.6)"/>
+<path d="M43 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 6) scale(0.6)"/>
+<path d="M80 19v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 6) scale(0.6)"/>
+<g transform="translate(7 30) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 56H113" fill="none" stroke-width="1"/>
+<g transform="translate(7 66) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 92H113" fill="none" stroke-width="1"/>
+<g transform="translate(7 102) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 128H113" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(1012 310) scale(1)">
+<use href="#chim" transform="translate(15 7) scale(0.8)"/>
+<use href="#chim" transform="translate(58 7) scale(0.8)"/>
+<use href="#chim" transform="translate(101 7) scale(0.8)"/>
+<path d="M0 20 L11 0H109L120 20Z" fill="url(#h)" stroke-width="1"/>
+<rect x="0" y="20" width="120" height="170" fill="white"/>
+<rect x="-2" y="20" width="124" height="3" fill="white"/>
+<path d="M6 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(10 7) scale(0.6)"/>
+<path d="M43 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(47 7) scale(0.6)"/>
+<path d="M80 20v-12l8 -10 8 10v12Z" fill="white" stroke-width="1"/>
+<use href="#w" transform="translate(84 7) scale(0.6)"/>
+<g transform="translate(7 31) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 57H120" fill="none" stroke-width="1"/>
+<g transform="translate(7 67) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 93H120" fill="none" stroke-width="1"/>
+<g transform="translate(7 103) scale(1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+<use href="#w" transform="translate(51 0) scale(1)"/>
+<use href="#w" transform="translate(68 0) scale(1)"/>
+<use href="#w" transform="translate(85 0) scale(1)"/>
+</g>
+<path d="M0 129H120" fill="none" stroke-width="1"/>
+</g>
+<g transform="translate(159 267) scale(0.7)">
+<rect x="-32" y="0" width="64" height="215" fill="white"/>
+<rect x="-32" y="-5" width="4" height="6" fill="white"/>
+<rect x="-24" y="-5" width="4" height="6" fill="white"/>
+<rect x="-16" y="-5" width="4" height="6" fill="white"/>
+<rect x="-8" y="-5" width="4" height="6" fill="white"/>
+<rect x="0" y="-5" width="4" height="6" fill="white"/>
+<rect x="8" y="-5" width="4" height="6" fill="white"/>
+<rect x="16" y="-5" width="4" height="6" fill="white"/>
+<rect x="24" y="-5" width="4" height="6" fill="white"/>
+<use href="#fin" transform="translate(-32 2) scale(1.2)"/>
+<rect x="-34" y="6" width="4" height="192" fill="white"/>
+<use href="#fin" transform="translate(32 2) scale(1.2)"/>
+<rect x="30" y="6" width="4" height="192" fill="white"/>
+<rect x="-36" y="4" width="72" height="2" fill="white"/>
+<rect x="-36" y="9" width="72" height="2" fill="white"/>
+<rect x="-36" y="56" width="72" height="2" fill="white"/>
+<rect x="-36" y="59" width="72" height="2" fill="white"/>
+<rect x="-36" y="108" width="72" height="2" fill="white"/>
+<rect x="-36" y="111" width="72" height="2" fill="white"/>
+<g transform="translate(-23 18) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 69) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 126) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+</g>
+<g transform="translate(331 218) scale(0.86)">
+<rect x="-32" y="0" width="64" height="215" fill="white"/>
+<rect x="-32" y="-5" width="4" height="6" fill="white"/>
+<rect x="-24" y="-5" width="4" height="6" fill="white"/>
+<rect x="-16" y="-5" width="4" height="6" fill="white"/>
+<rect x="-8" y="-5" width="4" height="6" fill="white"/>
+<rect x="0" y="-5" width="4" height="6" fill="white"/>
+<rect x="8" y="-5" width="4" height="6" fill="white"/>
+<rect x="16" y="-5" width="4" height="6" fill="white"/>
+<rect x="24" y="-5" width="4" height="6" fill="white"/>
+<use href="#fin" transform="translate(-32 2) scale(1.2)"/>
+<rect x="-34" y="6" width="4" height="192" fill="white"/>
+<use href="#fin" transform="translate(32 2) scale(1.2)"/>
+<rect x="30" y="6" width="4" height="192" fill="white"/>
+<rect x="-36" y="4" width="72" height="2" fill="white"/>
+<rect x="-36" y="9" width="72" height="2" fill="white"/>
+<rect x="-36" y="56" width="72" height="2" fill="white"/>
+<rect x="-36" y="59" width="72" height="2" fill="white"/>
+<rect x="-36" y="108" width="72" height="2" fill="white"/>
+<rect x="-36" y="111" width="72" height="2" fill="white"/>
+<g transform="translate(-23 18) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 69) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 126) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+</g>
+<g transform="translate(637 261) scale(0.72)">
+<rect x="-32" y="0" width="64" height="215" fill="white"/>
+<rect x="-32" y="-5" width="4" height="6" fill="white"/>
+<rect x="-24" y="-5" width="4" height="6" fill="white"/>
+<rect x="-16" y="-5" width="4" height="6" fill="white"/>
+<rect x="-8" y="-5" width="4" height="6" fill="white"/>
+<rect x="0" y="-5" width="4" height="6" fill="white"/>
+<rect x="8" y="-5" width="4" height="6" fill="white"/>
+<rect x="16" y="-5" width="4" height="6" fill="white"/>
+<rect x="24" y="-5" width="4" height="6" fill="white"/>
+<use href="#fin" transform="translate(-32 2) scale(1.2)"/>
+<rect x="-34" y="6" width="4" height="192" fill="white"/>
+<use href="#fin" transform="translate(32 2) scale(1.2)"/>
+<rect x="30" y="6" width="4" height="192" fill="white"/>
+<rect x="-36" y="4" width="72" height="2" fill="white"/>
+<rect x="-36" y="9" width="72" height="2" fill="white"/>
+<rect x="-36" y="56" width="72" height="2" fill="white"/>
+<rect x="-36" y="59" width="72" height="2" fill="white"/>
+<rect x="-36" y="108" width="72" height="2" fill="white"/>
+<rect x="-36" y="111" width="72" height="2" fill="white"/>
+<g transform="translate(-23 18) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 69) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 126) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+</g>
+<g transform="translate(913 167) scale(1)">
+<rect x="-32" y="0" width="64" height="215" fill="white"/>
+<rect x="-32" y="-5" width="4" height="6" fill="white"/>
+<rect x="-24" y="-5" width="4" height="6" fill="white"/>
+<rect x="-16" y="-5" width="4" height="6" fill="white"/>
+<rect x="-8" y="-5" width="4" height="6" fill="white"/>
+<rect x="0" y="-5" width="4" height="6" fill="white"/>
+<rect x="8" y="-5" width="4" height="6" fill="white"/>
+<rect x="16" y="-5" width="4" height="6" fill="white"/>
+<rect x="24" y="-5" width="4" height="6" fill="white"/>
+<use href="#fin" transform="translate(-32 2) scale(1.2)"/>
+<rect x="-34" y="6" width="4" height="192" fill="white"/>
+<use href="#fin" transform="translate(32 2) scale(1.2)"/>
+<rect x="30" y="6" width="4" height="192" fill="white"/>
+<rect x="-36" y="4" width="72" height="2" fill="white"/>
+<rect x="-36" y="9" width="72" height="2" fill="white"/>
+<rect x="-36" y="56" width="72" height="2" fill="white"/>
+<rect x="-36" y="59" width="72" height="2" fill="white"/>
+<rect x="-36" y="108" width="72" height="2" fill="white"/>
+<rect x="-36" y="111" width="72" height="2" fill="white"/>
+<g transform="translate(-23 18) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 69) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+<g transform="translate(-23 126) scale(1.1)">
+<use href="#w" transform="translate(0 0) scale(1)"/>
+<use href="#w" transform="translate(17 0) scale(1)"/>
+<use href="#w" transform="translate(34 0) scale(1)"/>
+</g>
+</g>
+<g transform="translate(116 170) scale(1)">
+<path d="M-11 -4 Q-4 -5 0 1 Q5 -6 13 -6" fill="none" stroke-width="1.6"/>
+</g>
+<g transform="translate(149 153) scale(0.62)">
+<path d="M-11 -4 Q-4 -5 0 1 Q5 -6 13 -6" fill="none" stroke-width="1.6"/>
+</g>
+<g transform="translate(183 185) scale(0.7)">
+<path d="M-11 -4 Q-4 -5 0 1 Q5 -6 13 -6" fill="none" stroke-width="1.6"/>
+</g>
+<g transform="translate(843 114) scale(0.9)">
+<path d="M-11 -4 Q-4 -5 0 1 Q5 -6 13 -6" fill="none" stroke-width="1.6"/>
+</g>
+<g transform="translate(872 89) scale(0.7)">
+<path d="M-11 -4 Q-4 -5 0 1 Q5 -6 13 -6" fill="none" stroke-width="1.6"/>
+</g>
+</svg>
