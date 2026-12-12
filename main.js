@@ -2,12 +2,12 @@ const root = document.documentElement
 const select = key => document.querySelector(key)
 function changeLang(en) {
   root.lang = en ? 'en' : 'zh-CN'
-  document.title = en ? 'Jinning Liang | Engineering Science, Oxford' : '梁晋宁 Jinning Liang | 牛津大学工程科学'
+  document.title = en ? 'Johnny Liang | Engineering Science, Oxford' : '梁晋宁 Johnny Liang | 牛津大学工程科学'
   select('#lang').setAttribute('aria-label', en ? '切换到中文' : 'Switch to English')
   select('#theme').setAttribute('aria-label', en ? 'Dark theme' : '深色模式')
   select('#menu').setAttribute('aria-label', en ? 'Navigation' : '导航菜单')
   select('nav').setAttribute('aria-label', en ? 'Main navigation' : '主导航')
-  select('.portrait img').alt = en ? 'Jinning Liang' : '梁晋宁'
+  select('.portrait img').alt = en ? 'Johnny Liang' : '梁晋宁'
   select('.resume').href = 'cv.html?lang=' + (en?'en':'zh')
   try {localStorage.setItem('language',root.lang)} catch {}
 }
